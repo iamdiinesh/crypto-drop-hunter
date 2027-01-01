@@ -1,9 +1,9 @@
 {
     "last_summary_date": "2027-01-01",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "visited_sources": [
-        "https://opensea.io/drops",
         "https://airdrops.io",
+        "https://opensea.io/drops",
         "https://airdropalert.com"
     ],
     "drops_processed": [],
